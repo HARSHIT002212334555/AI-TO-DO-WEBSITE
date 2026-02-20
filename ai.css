@@ -1,0 +1,174 @@
+body{
+  font-family: Arial;
+  margin:0;
+  padding:15px;
+  background:#f4f6f9;
+  transition:0.3s;
+}
+
+.dark{
+  background:#121212;
+  color:white;
+}
+
+h2{text-align:center;}
+
+.container{
+  max-width:800px;
+  margin:auto;
+  background:white;
+  padding:15px;
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.dark .container{
+  background:#1f1f1f;
+}
+
+input,select,button{
+  padding:8px;
+  margin:5px 0;
+  width:100%;
+}
+
+button{
+  cursor:pointer;
+}
+
+.task{
+  padding:10px;
+  margin-top:10px;
+  border-left:5px solid #007bff;
+  border-radius:5px;
+  background:#f9f9f9;
+}
+
+.dark .task{
+  background:#2b2b2b;
+}
+
+.High{border-color:red;}
+.Medium{border-color:orange;}
+.Low{border-color:green;}
+
+.completed{
+  text-decoration:line-through;
+  opacity:0.6;
+}
+
+.progress-bar{
+  height:10px;
+  background:#ddd;
+  border-radius:5px;
+  overflow:hidden;
+  margin-top:10px;
+}
+
+.progress{
+  height:100%;
+  background:green;
+  width:0%;
+  transition:0.3s;
+}
+
+.analytics{
+  margin-top:15px;
+  padding:10px;
+  background:#eef;
+  border-radius:5px;
+}
+
+.dark .analytics{
+  background:#333;
+}
+
+.toggle{
+  float:right;
+  cursor:pointer;
+}
+
+@media(max-width:600px){
+  .container{
+    padding:10px;
+  }
+}
+
+/* Horizontal Premium Progress */
+.progress-bar{
+  height:20px;
+  background:rgba(255,255,255,0.2);
+  border-radius:10px;
+  overflow:hidden;
+  margin-top:15px;
+}
+
+.progress{
+  height:100%;
+  background:linear-gradient(90deg,#00ffcc,#00b3ff);
+  width:0%;
+  transition:0.6s ease-in-out;
+  border-radius:10px;
+}
+
+/* Weekly Graph Section */
+.weekly-graph{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  margin-top:20px;
+  height:150px;
+}
+
+.bar{
+  width:12%;
+  background:linear-gradient(to top,#0072ff,#0044cc);
+  border-radius:10px 10px 0 0;
+  text-align:center;
+  color:black;
+  font-size:12px;
+  transition:0.5s;
+  position:relative;
+}
+
+.bar span{
+  position:absolute;
+  bottom:-20px;
+  left:0;
+  right:0;
+}
+
+.dark .bar{
+  background:linear-gradient(to top,#00ffcc,#00b3ff);
+  color:white;
+}
+
+.toast{
+  position:fixed;
+  top:20px;
+  right:20px;
+  background:linear-gradient(135deg,#ff416c,#ff4b2b);
+  color:white;
+  padding:12px 20px;
+  border-radius:8px;
+  opacity:0;
+  transform:translateY(-20px);
+  transition:0.4s ease;
+  z-index:1000;
+}
+
+.toast.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+.menu-icon{
+  float:right;
+  cursor:pointer;
+  font-size:20px;
+}
+
+#graphContainer{
+  display:block;
+  transition:0.4s;
+}
