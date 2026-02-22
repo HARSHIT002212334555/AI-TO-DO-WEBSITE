@@ -165,7 +165,7 @@ function weeklyGraph(){
         data: dataPoints,
         borderColor: "#6caec1",
         backgroundColor: "rgba(0,198,255,0.2)",
-        tension: 0.7,
+        tension: 0.4,
         fill: true,
         pointRadius: 5,
         pointBackgroundColor: "#00c6ff"
