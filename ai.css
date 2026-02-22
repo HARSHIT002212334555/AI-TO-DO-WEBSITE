@@ -28,8 +28,10 @@ h2{text-align:center;}
 
 input,select,button{
   padding:8px;
+  border-radius: 0.75rem;
   margin:5px 0;
   width:100%;
+  
 }
 
 button{
